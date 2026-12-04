@@ -1,7 +1,8 @@
 ---
 layout: post
-title: About me
+title: Bucket list
 category: Personal
+published: true
 ---
 
 My Bucket list: (in no particular order)

@@ -2,6 +2,7 @@
 layout: post
 title: Profiling evolution on graph of size 10
 category: Evolutionary Dynamics
+published: true
 ---
 
 ## Algebraic connectivity result

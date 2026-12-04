@@ -1,7 +1,8 @@
 ---
 layout: post
 title: Book Reviews
-category: Books
+category: Personal
+published: true
 ---
 
 I figured out that it is perhaps beneficial to me and, with some low probability, to others, that I document my brief thoughts after finishing books that I've read.

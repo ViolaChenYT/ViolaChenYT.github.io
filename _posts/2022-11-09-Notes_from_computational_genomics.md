@@ -2,6 +2,7 @@
 layout: post
 title: Computational Genomics
 category: Computational Biology
+published: true
 ---
 
 I took the course computational genomics at Carnegie Mellon in Spring 2022 and consolidated my own notes from the part of lectures that were on the exam. 

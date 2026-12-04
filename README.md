@@ -25,6 +25,12 @@ Hyde is a brazen two-column [Jekyll](http://jekyllrb.com) theme that pairs a pro
 Hyde is a theme built on top of [Poole](https://github.com/poole/poole), which provides a fully furnished Jekyll setup—just download and start the Jekyll server. See [the Poole usage guidelines](https://github.com/poole/poole#usage) for how to install and use Jekyll.
 
 
+### Unpublished posts
+
+Copy `_posts/_template.md` to a file named `YYYY-MM-DD-post-title.md` under `_posts`. Set `published: false` to keep the Markdown in GitHub while omitting the post from the website, All Posts, categories, search, and the Atom feed. Keep its category as usual. Change the value to `true` when the post is ready for the next site build.
+
+Anyone with access to the repository can read unpublished Markdown. Store confidential writing in a private repository.
+
 ## Options
 
 Hyde includes some customizable options, typically applied via classes on the `<body>` element.
