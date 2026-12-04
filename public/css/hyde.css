@@ -66,9 +66,9 @@ html {
     left: 0;
     bottom: 0;
     width: 18rem;
-    display: flex;
-    flex-direction: column;
     overflow-y: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-gutter: stable;
     text-align: left;
   }
 }
@@ -83,7 +83,7 @@ html {
   color: #fff;
   margin-top: 0;
   font-family: "Abril Fatface", serif;
-  font-size: 3.25rem;
+  font-size: 2.275rem;
 }
 
 /* Sidebar nav */
@@ -106,19 +106,6 @@ a.sidebar-nav-item:focus {
   margin-bottom: .25rem;
   color: #fff;
   font-weight: bold;
-}
-
-/* Sticky sidebar
- *
- * Add the `sidebar-sticky` class to the sidebar's container to affix it the
- * contents to the bottom of the sidebar in tablets and up.
- */
-
-@media (min-width: 48em) {
-  .sidebar-sticky {
-    width: 100%;
-    margin-top: auto;
-  }
 }
 
 .post-list time {

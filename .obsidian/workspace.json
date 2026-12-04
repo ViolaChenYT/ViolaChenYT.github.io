@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2026-12-04_what_is_God.md",
+                "file": "about.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-04_what_is_God"
+              "title": "about"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_posts/2026-12-04_what_is_God.md",
+                "file": "about.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_posts/2026-12-04_what_is_God.md",
+                "file": "about.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_posts/2026-12-04_what_is_God.md",
+                "file": "about.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -199,8 +199,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "20926f16685113de",
+  "active": "c5aa17369fd520c2",
   "lastOpenFiles": [
+    "fall2022update.pdf",
+    "LICENSE.md",
+    "README.md",
+    "about.md",
+    "_posts/2026-12-04_what_is_God.md",
     "_posts/2026-12-04_why_Im_addicted_to_web_novel.md",
     "_posts/2022-11-06-GNN_skipgram.md",
     "_posts/2022-11-07-my_little_adventure.md",
@@ -208,7 +213,6 @@
     "_posts/2022-11-10-life's_bucket_list.md",
     "_posts/2023-03-11-Grad_School_Application.md",
     "_posts/2022-12-06-Evo-update.md",
-    "_posts/2026-12-04_what_is_God.md",
     "_posts/2023-03-13-Book_reviews.md",
     "_tools/build-private-archive.rb",
     "_tools",
@@ -216,7 +220,6 @@
     "archive.html",
     "_posts/2026-12-04_.md",
     "_posts/_template.md",
-    "fall2022update.pdf",
     "public/js/post-search.js",
     "public/js",
     "search.html",
