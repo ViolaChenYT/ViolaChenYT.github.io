@@ -9,7 +9,7 @@
       <p class="lead">{{ site.description }}</p>
     </div>
 
-    <nav class="sidebar-nav">
+    <nav class="sidebar-nav" aria-label="Site navigation">
       <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
 
       {% comment %}
@@ -29,6 +29,16 @@
       <span class="sidebar-nav-item">Currently v{{ site.version }}</span>
 
     </nav>
+
+    {% assign categories = site.categories | sort %}
+    {% if categories.size > 0 %}
+      <nav class="sidebar-nav" aria-labelledby="sidebar-categories">
+        <p class="sidebar-section-title" id="sidebar-categories">Categories</p>
+        {% for category in categories %}
+          <a class="sidebar-nav-item" href="{{ '/categories/' | relative_url }}#{{ category[0] | slugify }}">{{ category[0] | escape }}</a>
+        {% endfor %}
+      </nav>
+    {% endif %}
 
     <p>&copy; {{ site.time | date: '%Y' }}. All rights reserved.</p>
   </div>

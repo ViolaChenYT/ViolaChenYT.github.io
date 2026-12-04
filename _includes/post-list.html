@@ -1,0 +1,8 @@
+<ul class="post-list"{% if include.searchable %} id="post-search-results"{% endif %}>
+  {% for post in include.posts %}
+    <li{% if include.searchable %} data-search-text="{{ post.title | escape }} {{ post.categories | join: ' ' | escape }} {{ post.content | strip_html | normalize_whitespace | escape_once }}"{% endif %}>
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date_to_string }}</time>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,17 @@
+---
+layout: default
+title: Categories
+permalink: /categories/
+---
+
+<div class="page">
+  <h1 class="page-title">Categories</h1>
+  {% assign categories = site.categories | sort %}
+  {% for category in categories %}
+    <section aria-labelledby="{{ category[0] | slugify }}">
+      <h2 id="{{ category[0] | slugify }}">{{ category[0] | escape }}</h2>
+      {% assign category_posts = category[1] %}
+      {% include post-list.html posts=category_posts %}
+    </section>
+  {% endfor %}
+</div>

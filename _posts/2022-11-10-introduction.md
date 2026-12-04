@@ -1,6 +1,7 @@
 ---
 layout: post
 title: About me
+category: Personal
 ---
 
 My Bucket list: (in no particular order)

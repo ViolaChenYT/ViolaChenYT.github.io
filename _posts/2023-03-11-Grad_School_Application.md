@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Graduation Programs Application (Computational Biology / CS / Biology Fall 2023)
+category: Grad School
 ---
 
 Hi there, Viola here.

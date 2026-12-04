@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Skip-gram method in graph representation learning
+category: Machine Learning
 ---
 
 As part of my little adventure into learning more about machine learning, I have joined a journal club on graph neural network (GNN).

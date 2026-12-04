@@ -1,6 +1,7 @@
 ---
 layout: post
 title: My little adventure in evolutionary dynamics
+category: Evolutionary Dynamics
 ---
 
 Here is the [initial proposal]({{ '/documents/' | relative_url }}evo_dym/07300proposal.pdf)

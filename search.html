@@ -1,0 +1,16 @@
+---
+layout: page
+title: Search
+permalink: /search/
+---
+
+<form id="post-search" role="search" hidden>
+  <label for="post-search-query">Search post titles, categories, and text</label>
+  <input id="post-search-query" type="search">
+</form>
+<noscript><p>Enable JavaScript to search, or browse the posts below.</p></noscript>
+<p id="post-search-status" role="status"></p>
+
+{% include post-list.html posts=site.posts searchable=true %}
+
+<script src="{{ '/public/js/post-search.js' | relative_url }}" defer></script>
