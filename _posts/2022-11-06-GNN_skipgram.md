@@ -6,10 +6,10 @@ title: Skip-gram method in graph representation learning
 As part of my little adventure into learning more about machine learning, I have joined a journal club on graph neural network (GNN).
 Here are my slides for the part I taught, which is mostly on skip-gram methods for graphs.
 
-- slides for [skip-gram background](../documents/skip-gram.pdf)
-- slides for [loss-function(I)](../documents/loss_function1.pdf)
-- slides for [loss-function(II)](../documents/loss_function2.pdf)
-- slides for [negative sampling](../documents/loss_function3.pdf)
+- slides for [skip-gram background]({{ '/documents/ML/' | relative_url }}skip-gram.pdf)
+- slides for [loss-function(I)]({{ '/documents/ML/' | relative_url }}loss_function1.pdf)
+- slides for [loss-function(II)]({{ '/documents/ML/' | relative_url }}loss_function2.pdf)
+- slides for [negative sampling]({{ '/documents/ML/' | relative_url }}loss_function3.pdf)
 
 <!-- [Jekyll](http://jekyllrb.com) is a static site generator, an open-source tool for creating simple yet powerful websites of all shapes and sizes. From [the project's readme](https://github.com/mojombo/jekyll/blob/master/README.markdown):
 

@@ -5,24 +5,24 @@ title: Profiling evolution on graph of size 10
 
 ## Algebraic connectivity result
 
-![alg_con](../documents/evo_dym/algebraic_con_group1.png)
-![algebraic](../documents/evo_dym/algebraic_group1_colored.png)
+![alg_con]({{ '/documents/' | relative_url }}evo_dym/algebraic_con_group1.png)
+![algebraic]({{ '/documents/' | relative_url }}evo_dym/algebraic_group1_colored.png)
 
 
 ## newest figure with a lot more runs (1million per data point) and more graphs.
 
-![new fig](documents/../../documents/evo_dym/fig_with_legend.png)
+![new fig]({{ '/documents/' | relative_url }}evo_dym/fig_with_legend.png)
 
 the line here is approximately y = 0.619 + 0..017 so it is around the same as graph of size 100. 
 Below are the 2 graphs corresponding to the 2 "detour" that is above the line.
 
-![graph13](../documents/evo_dym/graph13.png)
-![graph14](../documents/evo_dym/graph14.png)
+![graph13]({{ '/documents/' | relative_url }}evo_dym/graph13.png)
+![graph14]({{ '/documents/' | relative_url }}evo_dym/graph14.png)
 
 They are both dense graphs (a clique) with a very short "detour". I guess they may or may not count as true detour?
 I made some "asymmetric" graphs like the island graphs (as how I made them for graphs of 100 nodes), but it seems like we don't see much effect (my guess is that the degree difference is too little)
 
-![slide72](../documents/evo_dym/slide72.png)
+![slide72]({{ '/documents/' | relative_url }}evo_dym/slide72.png)
 
 I recall from this (slide 72) here that in graph of size 100, not much difference could be observed when degree difference < 10. Unfortunately, it is not possible to create larger degree differences in small graphs.
 
@@ -41,18 +41,18 @@ Recall that the calculated geometric mean for this set up,
   
 was about 0.632,
 and that the experimental ratio between pfix_max / pfix_0 for graph of size 100 and beyond is about 0.615
-![Boxplot of the ratio of pfix_max / pfix_0 for 2000 graphs of size 10](../documents/evo_dym/group1_boxplot.png)
+![Boxplot of the ratio of pfix_max / pfix_0 for 2000 graphs of size 10]({{ '/documents/' | relative_url }}evo_dym/group1_boxplot.png)
 Here in graphs of size 10, we observed a much higher ratio of pfix_max / pfix_0, suggesting that p-fix with variance is higher than expected in such small graphs, ie. high variability in fitness is less harmful. The reason for this is yet to be understood.
 
 ### Detour graphs still have a lower ratio of pfix_max / pfix_0
-![Scatter plot of pfix_max against pfix_0 for graphs of size 10](../documents/evo_dym/graph10c_group1_median_gradient.png)
+![Scatter plot of pfix_max against pfix_0 for graphs of size 10]({{ '/documents/' | relative_url }}evo_dym/graph10c_group1_median_gradient.png)
 Legend:
 - green: detour graphs, 
 - orange: more dense graphs,
 - blue: sparser graphs
 
 ### Geometric mean principle may not hold 
-![Scatter plot of pfix_max against pfix_0 for graphs of size 10](../documents/evo_dym/graph10c_group1_gradientofwellmixed.png)
+![Scatter plot of pfix_max against pfix_0 for graphs of size 10]({{ '/documents/' | relative_url }}evo_dym/graph10c_group1_gradientofwellmixed.png)
 The ratio of pfix_max / pfix_0 in a wellmixed population in about 0.77.
 The line y = 0.77x is plotted in the figure, and it seems like this is not the line that fits most points.
 It could also be the case that those 2000 graphs are graphs that deviate from the line.

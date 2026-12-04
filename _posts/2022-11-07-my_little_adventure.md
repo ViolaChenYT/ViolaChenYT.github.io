@@ -3,25 +3,25 @@ layout: post
 title: My little adventure in evolutionary dynamics
 ---
 
-Here is the [initial proposal](../documents/evo_dym/07300proposal.pdf)
+Here is the [initial proposal]({{ '/documents/' | relative_url }}evo_dym/07300proposal.pdf)
 
-Here is the [milestone report](../documents/evo_dym/07300_mildstone.pdf) after 2 months
+Here is the [milestone report]({{ '/documents/' | relative_url }}evo_dym/07300_mildstone.pdf) after 2 months
 
 Here are the bi-weekly updates the following semester 
-- [first](../documents/evo_dym/update1.pdf)
-- [second](../documents/evo_dym/update2.pdf)
-- [third](../documents/evo_dym/update3.pdf)
-- [fourth](../documents/evo_dym/update4.pdf)
-- [fifth](../documents/evo_dym/update5.pdf)
-- [six](../documents/evo_dym/update6.pdf) and [edit](../documents/evo_dym/update6edit.pdf)
-- [seven](../documents/evo_dym/final_report.pdf)
+- [first]({{ '/documents/' | relative_url }}evo_dym/update1.pdf)
+- [second]({{ '/documents/' | relative_url }}evo_dym/update2.pdf)
+- [third]({{ '/documents/' | relative_url }}evo_dym/update3.pdf)
+- [fourth]({{ '/documents/' | relative_url }}evo_dym/update4.pdf)
+- [fifth]({{ '/documents/' | relative_url }}evo_dym/update5.pdf)
+- [six]({{ '/documents/' | relative_url }}evo_dym/update6.pdf) and [edit]({{ '/documents/' | relative_url }}evo_dym/update6edit.pdf)
+- [seven]({{ '/documents/' | relative_url }}evo_dym/final_report.pdf)
 
-and here is my [final presentation slides](../documents/evo_dym/Untitled_presentation.pdf)
+and here is my [final presentation slides]({{ '/documents/' | relative_url }}evo_dym/Untitled_presentation.pdf)
 
-- [Nov14th update](../documents/evo_dym/Nov%2014%20update.pdf)
+- [Nov14th update]({{ '/documents/' | relative_url }}evo_dym/Nov%2014%20update.pdf)
 - hopefully more to come :)
 
-<!-- 
+{% comment %}
 <div class="message">
   Howdy! This is an example blog post that shows several types of HTML content supported in this theme.
 </div>
@@ -153,4 +153,5 @@ Nullam id dolor id nibh ultricies vehicula ut id elit. Sed posuere consectetur e
 
 -----
 
-Want to see something else added? <a href="https://github.com/poole/poole/issues/new">Open an issue.</a> -->
+Want to see something else added? <a href="https://github.com/poole/poole/issues/new">Open an issue.</a>
+{% endcomment %}

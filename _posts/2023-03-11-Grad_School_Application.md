@@ -1,9 +1,14 @@
-# Graduation Programs Application (Computational Biology / CS / Biology Fall 2023)
+---
+layout: post
+title: Graduation Programs Application (Computational Biology / CS / Biology Fall 2023)
+---
+
 Hi there, Viola here.
 
 I applied for PhD programs in computational biology / CS / biology and here are the results.
 
 Outcome: (8/12)
+
 | School      | Program | Outcome | 
 | ----------- | ----------- | --------------- |
 | MIT      | CSB  | Accepted |
@@ -100,4 +105,4 @@ take. This demonstrates commitment and dedication to the program.
   - I had the fortune of being around many gifted and nice PhD students and postdocs who are willing to help me read through my essay and give me advice. (they come from Harvard/MIT/Stanford/UW), but then after making 5-6 different drafts I start to question the point of continual editing, because I can't have a draft that pleases everybody, and editing drafts for individual schools can be really tiring 
 
 ## Resources
-- Mor Harchol-Balter's pdf document, I wish I had read it earlier, she is my ABSOLUTELY FAVORITE professor but she rejected me for working with her on research, very sad. 
+- Mor Harchol-Balter's pdf document, I wish I had read it earlier, she is my ABSOLUTELY FAVORITE professor but she rejected me for working with her on research, very sad.
